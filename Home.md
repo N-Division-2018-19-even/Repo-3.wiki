@@ -33,13 +33,16 @@ It is a gesture based bot| Gyroscopic sensor and accelerometer are required to s
 
 objectives | shooting | user friendly | gesture controlled
 -|-|-|-
-shooting | * |0 |1
--|-|-|-
-user friendly| 1|* |1
--|-|-|-
-gesture controlled| 0 |0 |*
--|-|-|-
+shooting | * |0 |0
+user friendly| 1|* |0
+gesture controlled| 1 |1 |*
 
+## Rank of the objectives in order of decreasing value of importance 
+1.Gesture control.
+
+2.User friendly.
+
+3.shooting
 
 ## list of constraints
 1.Maximum dimension are 10inch 10inch 10inch.
@@ -53,7 +56,9 @@ gesture controlled| 0 |0 |*
 ## list of functions
 
 
-1.The device should have a rotating cannon shaft and it must indicate after reload once the cannon is launched.
+1.The device should have a rotating cannon shaft and 
+
+2.It must indicate after reload once the cannon is launched.
 
 
 
