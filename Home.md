@@ -11,7 +11,15 @@ CLIENT- MADHU ASUNDI
 4|What is the budget of the device?|The device should not cost more that rs.4000|CONSTRAINT
 5|What should the weight of the device be?|The device should not weigh more than 2 kgs|CONSTRAINT
 6|Till when should the device be ready?| The device should be ready within 4 months|CONSTRAINT
-7|What other functions do you want the device to do?|The device should have a rotating cannon shaft and it must indicate after reload once the cannon is launched|FUNCTION
+7|What other functions do you want the device to do?|The device should have a rotating cannon shaft and it must indicate for reload once the cannon is launched|FUNCTION
+
+## OBSERVATIONS FROM SURVEY
+OBSERVATION FROM SURVEY|REQUIREMENTS
+-|-
+The bot will be used by a vast age group of people|The bot must be uesr friendly
+The bot must sense the connon ball and indicate in its absence|It must have an IR sensor to sense the presence of cannon ball
+The gestures must be used to move the device as well as the cannon shaft|Individual hand gestures should be alloted for the wheel motors and the cannon shaft controller
+It is a gesture based bot| Gyroscopic sensor and accelerometer are required to sense gestures.
 
 
 
