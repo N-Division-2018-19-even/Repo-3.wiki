@@ -12,6 +12,7 @@ CLIENT- MADHU ASUNDI
 5|What should the weight of the device be?|The device should not weigh more than 2 kgs|CONSTRAINT
 6|Till when should the device be ready?| The device should be ready within 4 months|CONSTRAINT
 7|What other functions do you want the device to do?|The device should have a rotating cannon shaft and it must indicate for reload once the cannon is launched|FUNCTION
+8|What other types of contols would you like the bot to have?|It must also be controlled by an android device.|Function
 
 ## OBSERVATIONS FROM SURVEY
 OBSERVATION FROM SURVEY|REQUIREMENTS
@@ -31,11 +32,11 @@ It is a gesture based bot| Gyroscopic sensor and accelerometer are required to s
 
 ## Pairwise comparison chart
 
-objectives | shooting | user friendly | gesture controlled
+Objectives | Shooting | User friendly | Gesture controlled
 -|-|-|-
-shooting | * |0 |0
-user friendly| 1|* |0
-gesture controlled| 1 |1 |*
+Shooting | * |0 |0
+User friendly| 1|* |0
+Gesture controlled| 1 |1 |*
 
 ## Rank of the objectives in order of decreasing value of importance 
 1.Gesture control.
