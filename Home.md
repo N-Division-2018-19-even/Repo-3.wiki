@@ -43,24 +43,29 @@ gesture controlled| 1 |1 |*
 2.User friendly.
 
 3.Shooting
+## Problem defination version 1.1
+Design a gesture controlled,user friendly shooting robotic canon.
 
 ## List of constraints
-1. Maximum dimension are 10inch 10inch 10inch.
+1. Maximum dimension are 10inch  10inch 10inch.
 
 2. The total budget should not be more than Rs.4000.
 
 3. The total weight should not exceed more than 2 kilograms.
 
 4. The device should be ready with 4 months.
-
+## Problem defination version 1.2
+Design a gesture controlled,user friendly shooting robotic canon,with dimensions 10 *10 *10 inch,weighing not more than 2 kilograms,the total budget should not exceed more than Rs.4000.
+ 
 ## List of functions
 
 
 1. The device should have a rotating cannon shaft. 
 
 2. It must indicate after reload once the cannon is launched.
+## Problem defination version 1.3
 
-
+Design a gesture controlled,user friendly shooting robotic canon,with dimensions 10*10*10 inch,weighing not more than 2 kilograms,the total budget should not exceed more than Rs.4000 it should also have a rotating canon shaft and the launch should be indicated.
 
 
 
