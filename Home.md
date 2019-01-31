@@ -41,3 +41,26 @@ gesture controlled| 0 |0 |*
 -|-|-|-
 
 
+## list of constraints
+1.Maximum dimension are 10inch 10inch 10inch.
+
+2.The total budget should'nt be more than Rs.4000.
+
+3.The total weight should not exceed more than 2 kilograms.
+
+4.The device should be ready with 4 months.
+
+## list of functions
+
+
+1.The device should have a rotating cannon shaft and it must indicate after reload once the cannon is launched.
+
+
+
+
+
+
+
+
+
+
