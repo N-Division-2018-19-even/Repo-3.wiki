@@ -9,6 +9,21 @@ Sl. No.|Components or Parts used|Mechanism/working Principle Identified|Links
 4|TRANSMITTER-RECIEVER CIRCUIT|The following circuit diagram shows the FM transmitter circuit and the required electrical and electronic components for this circuit is the power supply of 9V, resistor, capacitor, trimmer capacitor, inductor, mic, transmitter, and antenna. Let us consider the microphone to understand the sound signals and inside the mic there is a presence of capacitive sensor. It produces according to the vibration to the change of air pressure and the AC signal.The formation of the oscillating tank circuit can be done through the transistor of 2N3904 by using the inductor and variable capacitor. The transistor used in this circuit is an NPN transistor used for general purpose amplification. If the current is passed at the inductor L1 and variable capacitor then the tank circuit will oscillate at the resonant carrier frequency of the FM modulation. The negative feedback will be the capacitor C2 to the oscillating tank circuit.To generate the radio frequency carrier waves the FM transmitter circuit requires an oscillator. The tank circuit is derived from the LC circuit to store the energy for oscillations. The input audio signal from the mic penetrated to the base of the transistor, which modulates the LC tank circuit carrier frequency in FM format. The variable capacitor is used to change the resonant frequency for fine modification to the FM frequency band. The modulated signal from the antenna is radiated as radio waves at the FM frequency band and the antenna is nothing but copper wire of 20cm long and 24 gauge. In this circuit the length of the antenna should be significant and here you can use the 25-27 inches long copper wire of the antenna.|https://www.elprocus.com/making-of-fm-transmitter-circuit-working-application/
 
 Q. What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+## Accelerometer based Gesture Control Robot
+
+
+Nowadays, robotics are becoming one of the most advanced in the field of technology. The applications of robotics mainly involve in automobiles, medical, construction, defense and also used as a fire fighting robot to help the people from the fire accident. But, controlling the robot with a remote or a switch is quite complicated. So, a new project is developed that is, an accelerometer based gesture control robot. The main goal of this project is to control the movement of the robot with hand gesture using accelerometer.
+
+![](https://www.elprocus.com/wp-content/uploads/2015/10/Accelerometer-based-Gesture-Control-Robot.jpg)
+
+
+This project includes transmitter section and receiver section. The required components to build this project are Ht12e, Ht12d, L293D, AT89S52, 7805, capacitor, crystal, PBT connector, single pole antenna, resistor, LED, accelerometer and battery.The accelerometer is an essential device in this project.
+accelerometer or transmitter device depends upon the hand gesture. Through transmitter device, a command is received and it is processed with the help of At89S51 microcontroller. This microcontroller gives signal to the robot to move in the preferred direction. The basic working principle of this robot set of the data signals of transmitting device readings to the microcontroller fitted in the robot. The preprogrammed microcontroller runs according to the program, which make the robot work accordingly.
+
+A gesture controlled robot using an accelerometer is one kind of robot which can be operated by the movement of hand by placing an accelerometer on it. This project is divided into two parts transmitter device and receiver device. Where a gesture device works as a transmitter device and a robot works as a receiver device.When a transmitting device (accelerometer) is placed on the hand, then it will send signals to the robot for the required operation.
+The major components used in the transmitting section include an accelerometer, comparator, HT12E IC encoder and RF transmitter.
+
+
 
 
 
