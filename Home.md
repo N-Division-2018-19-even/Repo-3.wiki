@@ -6,9 +6,9 @@ CLIENT- MADHU ASUNDI
 ## QUESTIONS-
 
 1. What type of gesture controlled bot do you desire?
-
+- canon shooting bot
 2. People of what age will be using it?
-
+-
 3. What are the dimensions you want the bot to exhibit?
 
 4. What is the budget of the device?
