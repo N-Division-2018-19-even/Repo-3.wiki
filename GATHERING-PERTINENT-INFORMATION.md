@@ -23,6 +23,22 @@ accelerometer or transmitter device depends upon the hand gesture. Through trans
 A gesture controlled robot using an accelerometer is one kind of robot which can be operated by the movement of hand by placing an accelerometer on it. This project is divided into two parts transmitter device and receiver device. Where a gesture device works as a transmitter device and a robot works as a receiver device.When a transmitting device (accelerometer) is placed on the hand, then it will send signals to the robot for the required operation.
 The major components used in the transmitting section include an accelerometer, comparator, HT12E IC encoder and RF transmitter.
 
+Q.	Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+−	The gestures are used in mobile phones for a better user experience.
+          There are two types of gestures in a phone- a screen touch gesture or a phone motion gesture.
+
+![](http://2.bp.blogspot.com/-j_BPw3S7bLg/UpwrwnbxjEI/AAAAAAAAAHw/sAdkxqcaw5I/s1600/7.gif)
+−	Gestures are also used in VR gaming platform.
+
+![](https://regmedia.co.uk/2017/04/24/shutterstock_virtual_reality.jpg?x=1200&amp;y=794)−	 
+−	Mousepad gestures is a common feature in laptops nowadays.
+![](https://www.intowindows.com/wp-content/uploads/2012/10/Touchpad-Gestures.jpg)
+
+−	TUI (Touchless User Interface) is a type of machine interaction where user inputs are through body gestures.
+
+![](http://1.bp.blogspot.com/_loc3cV0kETU/TRe3t7EgApI/AAAAAAAAAl0/8bBx5MEhuKc/s1600/1293350331_elliptic-labs-2010-12-22-599.jpg)
+
+
 
 
 
