@@ -22,6 +22,22 @@ The gestures must be used to move the device as well as the cannon shaft|Individ
 It is a gesture based bot| Gyroscopic sensor and accelerometer are required to sense gestures.
 
 
+## list of objectives
+1. canon bot should be able to shot
 
+2.user friendly
+
+3. bot should be gesture controlled 
+
+## pairwise comparison chart
+
+objectives | shooting | user friendly | gesture controlled
+-|-|-|-
+shooting | * |0 |1
+-|-|-|-
+user friendly| 1|* |1
+-|-|-|-
+gesture controlled| 0 |0 |*
+-|-|-|-
 
 
