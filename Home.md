@@ -22,14 +22,14 @@ The gestures must be used to move the device as well as the cannon shaft|Individ
 It is a gesture based bot| Gyroscopic sensor and accelerometer are required to sense gestures.
 
 
-## list of objectives
-1. canon bot should be able to shot
+## List of objectives
+1. Canon bot should be able to shot.
 
-2.user friendly
+2. User friendly.
 
-3. bot should be gesture controlled 
+3. Bot should be gesture controlled. 
 
-## pairwise comparison chart
+## Pairwise comparison chart
 
 objectives | shooting | user friendly | gesture controlled
 -|-|-|-
@@ -42,21 +42,21 @@ gesture controlled| 1 |1 |*
 
 2.User friendly.
 
-3.shooting
+3.Shooting
 
-## list of constraints
+## List of constraints
 1.Maximum dimension are 10inch 10inch 10inch.
 
-2.The total budget should'nt be more than Rs.4000.
+2.The total budget should not be more than Rs.4000.
 
 3.The total weight should not exceed more than 2 kilograms.
 
 4.The device should be ready with 4 months.
 
-## list of functions
+## List of functions
 
 
-1.The device should have a rotating cannon shaft and 
+1.The device should have a rotating cannon shaft. 
 
 2.It must indicate after reload once the cannon is launched.
 
