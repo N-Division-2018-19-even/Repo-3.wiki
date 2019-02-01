@@ -45,6 +45,7 @@ Range|1|1|0|*|2
 
 ## OBJECTIVES ARRANGED ACCORDING TO PRIORITY-
 1.Gesture control.
+
 2. Range
 
 3.User friendly.
