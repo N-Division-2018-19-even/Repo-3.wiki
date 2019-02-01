@@ -36,10 +36,10 @@ It must also be possible to control it through an android phone|Bluetooth techno
 
 Objectives | Shooting | User friendly | Gesture controlled|Range|Score
 -|-|-|-|-|-
-Shooting | * |0 |0|1|1
+Shooting | * |0 |0|0|0
 User friendly| 1|* |0|0|1
 Gesture controlled| 1 |1 |*|1|3
-Range|0|1|1|*|2
+Range|1|1|0|*|2
 
 ## OBJECTIVES ARRANGED ACCORDING TO PRIORITY-
 1.Gesture control.
