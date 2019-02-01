@@ -1,5 +1,5 @@
 # GATHERING PERTINENT INFORMATION
-##GESTURE BASED ROBOTICS IS SLOWLY GAINING ITS MOMENTUM IN INDUSTRIAL APPLIANCES.A SCIENCE MUSEUM IS INTERESTED IN SHOWCASING THIS NEW TREND.
+## GESTURE BASED ROBOTICS IS SLOWLY GAINING ITS MOMENTUM IN INDUSTRIAL APPLIANCES.A SCIENCE MUSEUM IS INTERESTED IN SHOWCASING THIS NEW TREND.
 
 Q. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
