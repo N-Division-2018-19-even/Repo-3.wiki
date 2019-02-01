@@ -45,7 +45,7 @@ Q.	Observe in local market, online market, and various labs of the college and i
 ![](http://1.bp.blogspot.com/_loc3cV0kETU/TRe3t7EgApI/AAAAAAAAAl0/8bBx5MEhuKc/s1600/1293350331_elliptic-labs-2010-12-22-599.jpg)
 
  Q. Cost estimation for the existing solution.
-- when estimated, the total cost comes out upto Rs.3900.
+- when estimated, the total cost comes to be upto Rs.3900.
 
 
 
