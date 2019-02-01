@@ -8,10 +8,10 @@ CLIENT- MADHU ASUNDI
 -|-|-|-
 1|What type of gesture controlled bot do you desire?|canon shooting bot| OBJECTIVE
 2|People of what age will be using it?|As it is a museum, people of a vast age range will be using it|OBJECTIVE
-3|What range of control would you like the bot to have?|As it will be used in a museum, 10 mtr radius is enough.|OBJECTIVE
-4|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 10inch * 10 inch *10 inch|CONSTRAINT
+3|What range of control would you like the bot to have?|As it will be used in a museum,it should have maximum range.|OBJECTIVE
+4|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 10 inch * 10 inch *10 inch|CONSTRAINT
 5|What is the budget of the device?|The device should not cost more that Rs.4000|CONSTRAINT
-6|What should the weight of the device be?|The device should not weigh more than 2 kgs|CONSTRAINT
+6|What should the weight of the device be?|The device should not weigh more than 2 kg|CONSTRAINT
 7|Till when should the device be ready?| The device should be ready within 4 months|CONSTRAINT
 8|What other functions do you want the device to do?|The device must be able to change the direction and it must indicate or reload once the cannon is launched|FUNCTION
 9|What other types of controls would you like the bot to have?|It must also be controlled by an android device.|FUNCTION
