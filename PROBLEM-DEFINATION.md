@@ -32,7 +32,7 @@ It must also be possible to control it through an android phone|Bluetooth techno
 
 3. Bot should be gesture controlled. 
 
-4. Bot must have a range of 10 meters from the controller.
+4. Bot must have a maximum  range from the controller.
 
 ## PAIRWISE COMPARISON CHART
 
@@ -46,14 +46,14 @@ Range|1|1|0|*|2
 ## OBJECTIVES ARRANGED ACCORDING TO PRIORITY-
 1.Gesture control.
 
-2. Range
+2.Range
 
 3.User friendly.
 
 4.Shooting
 
 ## Problem definition version 1.1
-Design a gesture based robot for a museum whose range is at least 10 meters,user friendly, and must shoot cannon balls when commanded.
+Design a gesture based robot for a museum whose range should be maximum ,user friendly, and must shoot cannon balls when commanded.
 
 ## LIST OF CONSTRAINTS
 1. Maximum dimension are 10inch * 10inch * 10inch.
@@ -64,7 +64,7 @@ Design a gesture based robot for a museum whose range is at least 10 meters,user
 
 4. The device should be ready with 4 months.
 ## Problem definition version 1.2
-Design a gesture controlled bot for a museum whose range is at least 10 meters,user friendly and must shoot cannon balls when commanded.With dimensions 10 *10 *10 inch,weighing not more than 2 kilograms,the total budget should not exceed more than Rs.4000.
+Design a gesture controlled bot for a museum whose range should be maximum ,user friendly and must shoot cannon balls when commanded.With dimensions 10 *10 *10 inch,weighing not more than 2 kilograms,the total budget should not exceed more than Rs.4000.
  
 ## LIST OF FUNCTIONS
 
@@ -76,7 +76,7 @@ Design a gesture controlled bot for a museum whose range is at least 10 meters,u
 3. It must also be controlled by an android device.
 ## Problem defination version 1.3
 
-Design a gesture controlled bot for a museum whose range is at least 10 meters,user friendly and must shoot cannon balls when commanded.With dimensions 10 *10 *10 inch,weighing not more than 2 kilograms,the total budget should not exceed more than Rs.4000.It must have a rotating cannon shaft and must indicate for reload once the cannon is shot, and must also be possible to control it through an android device .
+Design a gesture controlled bot for a museum whose range should be maximum,user friendly and must shoot cannon balls when commanded.With dimensions 10 *10 *10 inch,weighing not more than 2 kilograms,the total budget should not exceed more than Rs.4000.It must have a rotating cannon shaft and must indicate for reload once the cannon is shot, and must also be possible to control it through an android device .
  
 
 
