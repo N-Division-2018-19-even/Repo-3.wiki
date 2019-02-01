@@ -1,4 +1,4 @@
-# PROBLEM DEFINATION
+# PROBLEM DEFINITION
 DESIGNERS-SAMEER,SHRADDHA & SAKSHI.
 
 UESRS- PEOPLE VISITING THE MUSEUM
@@ -20,7 +20,7 @@ CLIENT- MADHU ASUNDI
 ## OBSERVATIONS FROM SURVEY
 OBSERVATION FROM SURVEY|REQUIREMENTS
 -|-
-The bot will be used by a vast age group of people|The bot must be user friendly
+The bot will be used by a vast age group of people|The bot must be user friendly and RUGGED.
 The bot must sense the cannon ball and indicate in its absence|It must sense the presence of cannon balls.
 The gestures must be used to move the device as well as the cannon shaft|Individual hand gestures should be allotted for its movement and shooting.
 It is a gesture based bot| Sensors are required to sense gestures.
