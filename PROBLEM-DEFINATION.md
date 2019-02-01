@@ -7,13 +7,14 @@ CLIENT- MADHU ASUNDI
 -|-|-|-
 1|What type of gesture controlled bot do you desire?|canon shooting bot| OBJECTIVE
 2|People of what age will be using it?|As it is a museum, people of a vast age range will be using it|OBJECTIVE
-3|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 10inch*10 inch*10 inch|CONSTRAINT
-4|What is the budget of the device?|The device should not cost more that rs.4000|CONSTRAINT
-5|What should the weight of the device be?|The device should not weigh more than 2 kgs|CONSTRAINT
-6|Till when should the device be ready?| The device should be ready within 4 months|CONSTRAINT
-7|What other functions do you want the device to do?|The device should have a rotating cannon shaft and it must indicate for reload once the cannon is launched|FUNCTION
-8|What other types of contols would you like the bot to have?|It must also be controlled by an android device.|FUNCTION
-9|What range of control would you like the bot to have?|As it will be used in a museum, 10 mtr radius is enough.|OBJECTIVE
+3|What range of control would you like the bot to have?|As it will be used in a museum, 10 mtr radius is enough.|OBJECTIVE
+4|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 10inch * 10 inch *10 inch|CONSTRAINT
+5|What is the budget of the device?|The device should not cost more that Rs.4000|CONSTRAINT
+6|What should the weight of the device be?|The device should not weigh more than 2 kgs|CONSTRAINT
+7|Till when should the device be ready?| The device should be ready within 4 months|CONSTRAINT
+8|What other functions do you want the device to do?|The device should have a rotating cannon shaft and it must indicate or reload once the cannon is launched|FUNCTION
+9|What other types of contols would you like the bot to have?|It must also be controlled by an android device.|FUNCTION
+
 ## OBSERVATIONS FROM SURVEY
 OBSERVATION FROM SURVEY|REQUIREMENTS
 -|-
@@ -26,11 +27,11 @@ It must also be possible to control it through an android phone|Bluetooth techno
 ## LIST OF OBJECTIVES
 1. Cannon bot should be able to shoot cannons from the shaft.
 
-2. User friendly.
+2. The bot must be User friendly.
 
 3. Bot should be gesture controlled. 
 
-4. Bot must have a range of 10 metres fronM the controller.
+4. Bot must have a range of 10 metres from the controller.
 
 ## PAIRWISE COMPARISON CHART
 
@@ -64,7 +65,7 @@ Design a gesture based robot for a museum whose range is at least 10 metres,user
 ## Problem defination version 1.2
 Design a gesture controlled bot for a museum whose range is at least 10 metres,user friendly and must shoot cannon balls when commanded.With dimensions 10 *10 *10 inch,weighing not more than 2 kilograms,the total budget should not exceed more than Rs.4000.
  
-## List of functions
+## LIST OF FUNCTIONS
 
 
 1. The device should have a rotating cannon shaft. 
