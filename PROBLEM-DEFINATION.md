@@ -53,7 +53,7 @@ Range|1|1|0|*|2
 4.Shooting
 
 ## Problem definition version 1.1
-Design a gesture based robot for a museum whose range should be maximum ,user friendly, and must shoot cannon balls when commanded.
+Design a gesture based robot for a museum whose range should be maximum,user friendly and must shoot cannon balls when commanded.
 
 ## LIST OF CONSTRAINTS
 1. Maximum dimension are 10inch * 10inch * 10inch.
