@@ -8,7 +8,7 @@ Sl. No.|Components or Parts used|Mechanism/working Principle Identified|Links
 1|ELECTRIC MOTOR(MECHANICAL)|A motor is a device which converts electrical energy into mechanical energy.Its working is based on Fleming's left hand rule.The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force"..![](https://4.bp.blogspot.com/-JGGYnzhazBs/VKYw5lsGlfI/AAAAAAAABCI/ebTZr0yJnhc/s1600/Direct_Current_Electrical_Motor_Model(_DC_Motor_)_50_degree_split_ring.gif)The above animation shows how a motor works. the field windings give rise to an electric field and when current is passed through armature windings,the motor shaft rotates.|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
 2|GEARS(MECHANICAL)|Gears are devices used to transfer rotational mechanical energy from one device to another.They are circular discs with an evenly cut surface, causing "teeth" around them, which help increase friction and hence efficiency.the time period of rotation of gears can be controlled by changing the size of teeth and the disc.![](https://www.engineersedge.com/images/gear-nomenclature.png) In the above diagram,When the teeth of two gears interlock they are said to mesh|https://chestofbooks.com/crafts/metal/Applied-Science-Metal-Workers/335-The-Principle-Of-Gearing.htmlhttps://www.engineersedge.com/gear_formula.htm
 3|GYROSCOPIC SENSOR|Gyroscopic sensor is a device which follows the principle that is the tendency of angular momentum to go where the torque is. When a body is in circular motion, it experiences both tangential velocity and acceleration, which are mutually perpendicular vectors.So the ody takes a path betwen these vectors, hence forming a circle. This analogy when taken in a 3d space, gives rise to the gyroscopic principle.|https://www.quora.com/What-is-the-principle-of-how-a-gyroscope-works
-4|TRANSMITTER-RECIEVER CIRCUIT|It is a 2-circuited system for wireless transfer of signal. THe 2 circuits, namely the transmitter and the reciever circuit, function as they are called,i.e, the transmitter transmits or sends signals and the reciever recieves it.the block diagram is as follows-|https://www.elprocus.com/making-of-fm-transmitter-circuit-working-application/
+4|TRANSMITTER-RECIEVER CIRCUIT|It is a 2-circuited system for wireless transfer of signal. THe 2 circuits, namely the transmitter and the reciever circuit, function as they are called,i.e, the transmitter transmits or sends signals and the reciever recieves it.the block diagram is as follows-![](http://www.ho.com.hk/IMG00017.gif)|https://www.elprocus.com/making-of-fm-transmitter-circuit-working-application/
 
 Q. What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 ## Accelerometer based Gesture Control Robot
@@ -29,18 +29,26 @@ Q.	Observe in local market, online market, and various labs of the college and i
 
 −	The gestures are used in mobile phones for a better user experience.
           There are two types of gestures in a phone- a screen touch gesture or a phone motion gesture.
+for example, our phones stop ringing if we flip it. the in-call display goes off when the phone is kept near the user's ear.
 
-![](http://2.bp.blogspot.com/-j_BPw3S7bLg/UpwrwnbxjEI/AAAAAAAAAHw/sAdkxqcaw5I/s1600/7.gif)
+![the phone gesture example.](http://2.bp.blogspot.com/-j_BPw3S7bLg/UpwrwnbxjEI/AAAAAAAAAHw/sAdkxqcaw5I/s1600/7.gif)
+
 
 −	Gestures are also used in VR gaming platform.
+Gaming has gone a long distance and the new generation of gaming, VR gaming, allows user to indulge into an environment and oplay the game by using body gestures.
 
-![](https://regmedia.co.uk/2017/04/24/shutterstock_virtual_reality.jpg?x=1200&amp;y=794)−	 
 
-−	Mousepad gestures is a common feature in laptops nowadays.
-![](https://www.intowindows.com/wp-content/uploads/2012/10/Touchpad-Gestures.jpg)
+![A person playing an immersive VR game.](https://regmedia.co.uk/2017/04/24/shutterstock_virtual_reality.jpg?x=1200&amp;y=794)−	 
+
+−	Mousepad gestures is a common feature in laptops nowadays. Quick gestures like 3 finger swipe, pinch up, pinch down etc make the taskes of the user easier to perform.
+
+
+![Examples for mousepad gestures](https://www.intowindows.com/wp-content/uploads/2012/10/Touchpad-Gestures.jpg)
 
 
 −	TUI (Touchless User Interface) is a type of machine interaction where user inputs are through body gestures.
+The presentations become more indulging when the slides are changed by a wave of the hand, rather then the press of a button. TUI helps the user to achieve this control over the system.
+
 
 ![](http://1.bp.blogspot.com/_loc3cV0kETU/TRe3t7EgApI/AAAAAAAAAl0/8bBx5MEhuKc/s1600/1293350331_elliptic-labs-2010-12-22-599.jpg)
 
