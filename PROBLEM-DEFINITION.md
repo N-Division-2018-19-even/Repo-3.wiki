@@ -74,7 +74,7 @@ Design a gesture based robot for a museum, it must be user friendly and must sho
 
 2. It must be able to aim at a target.
 
-3.It must notify once the cannon is shot.
+3. It must notify once the cannon is shot.
 
 4. It must notify if there are no cannon balls for shooting.
 
