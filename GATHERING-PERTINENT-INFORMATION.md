@@ -52,6 +52,20 @@ The presentations become more indulging when the slides are changed by a wave of
 
 ![](http://1.bp.blogspot.com/_loc3cV0kETU/TRe3t7EgApI/AAAAAAAAAl0/8bBx5MEhuKc/s1600/1293350331_elliptic-labs-2010-12-22-599.jpg)
 
+## Gesture Controlled Wheelchair Using ATmega32
+
+Wheelchairs are useful for people for whom walking is difficult or impossible due to some illness, injury or disability. There are different types of wheelchairs. Manual wheelchairs are pushed using their handles. Motorised wheelchairs, are driven by joystick.
+
+Voice-controlled wheelchairs are the latest development. These can be driven just by giving voice commands. A more advanced and intelligent version of the wheelchair is controlled directly through human mind, such as the one used by renowned scientist Stephen Hawking.
+
+In case a person is unable to move the wheelchair even with joystick or voice command, an alternative is gesture-controlled wheelchair. The wheelchair moves as per user’s finger gestures. The user has to simply bend his fingers to move the wheelchair.
+
+Here we present the project to control a wheelchair through finger gestures. It uses flex sensors to record finger gestures. The gesture signals are fed to ATmega32 microcontroller, which processes the information to control four DC motors in order to move the wheelchair in any desired direction.
+
+Flex sensors are widely used to convert finger gestures into equivalent electrical signals. These are actually variable resistors, whose resistance changes when these are bent in either direction. This change in resistance is converted into an equivalent voltage, which can be used for further processing. The author’s prototype including the sensor arrangement
+
+
+
  Q. Cost estimation for the existing solution.
 - when estimated, the total cost comes to be upto Rs.3900.
 
