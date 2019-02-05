@@ -10,7 +10,7 @@ CLIENT- MADHU ASUNDI
 1|What type of gesture controlled bot do you desire?|gesture based wheelchair| OBJECTIVE
 2|People of what age will be using it?|As it is a museum, people of a vast age range will be using it|OBJECTIVE
 3|What other types of controls would you like the bot to have?|It must also be controlled by an android device.|OBJECTIVE
-4|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 10 inch * 10 inch *10 inch|CONSTRAINT
+4|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 20 inch * 20 inch *20 inch|CONSTRAINT
 5|What is the budget of the device?|The device should not cost more that Rs.4000|CONSTRAINT
 6|What should the weight of the device be?|The device should not weigh more than 4 kg|CONSTRAINT
 7|Till when should the device be ready?| The device should be ready within 4 months|CONSTRAINT
