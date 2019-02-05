@@ -27,7 +27,7 @@ It is a gesture based bot| Sensors are required to sense gestures.
 It must also be possible to control it through an android phone|Wireless technology is required.
 
 ## LIST OF OBJECTIVES
-1. Cannon bot should be able to shoot cannons.
+1. wheelchair must be able to sense the obstacle.
 
 2. The bot must be User friendly.
 
@@ -37,9 +37,9 @@ It must also be possible to control it through an android phone|Wireless technol
 
 ## PAIRWISE COMPARISON CHART
 
-Objectives | Shooting | User friendly | Gesture controlled|Alternate device control|Score
+Objectives | Sensing obstacle | User friendly | Gesture controlled|Alternate device control|Score
 -|-|-|-|-|-
-Shooting | * |0 |0|1|1
+Sensing obstacle | * |0 |0|1|1
 User friendly| 1|* |0|1|2
 Gesture controlled| 1 |1 |*|1|3
 Alternate device control|0|0|0|*|0
@@ -49,12 +49,12 @@ Alternate device control|0|0|0|*|0
 
 2.User friendly.
 
-3.Shooting
+3.Sensing obstacle.
 
-4.Alternate device control
+4.Alternate device control.
 
 ## Problem definition version 1.1
-Design a gesture based robot for a museum, it must be user friendly and must shoot cannon balls when commanded,and it should have an alternate device for control.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacle,and it should have an alternate device for control.
 
 ## LIST OF CONSTRAINTS
 1. Maximum dimension are 10inch * 10inch * 10inch.
@@ -74,7 +74,7 @@ Design a gesture based robot for a museum, it must be user friendly and must sho
 
 2. It must be able to aim at a target.
 
-3. It must notify once the cannon is shot.
+3. It must notify if there is obstacle in the path.
 
 4. It must notify if there are no cannon balls for shooting.
 
