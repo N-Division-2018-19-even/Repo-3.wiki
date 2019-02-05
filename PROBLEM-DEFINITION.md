@@ -54,7 +54,7 @@ Alternate device control|0|0|0|*|0
 4.Alternate device control.
 
 ## Problem definition version 1.1
-Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacle,and it should have an alternate device for control.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacle,and it should have an alternate mode for control from a device.
 
 ## LIST OF CONSTRAINTS
 1. Maximum dimension are 20inch * 20inch * 20inch.
@@ -65,7 +65,7 @@ Design a gesture based wheelchair for a museum, it must be user friendly and mus
 
 4. The device should be ready with 4 months.
 ## Problem definition version 1.2
-Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles and it should have an alternate device for control.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles and it should have an alternate mode for control from a device.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.
  
 ## LIST OF FUNCTIONS
 
@@ -79,7 +79,7 @@ Design a gesture based wheelchair for a museum, it must be user friendly and mus
 
 ## Problem definition version 1.3
 
-Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles,and it should have an alternate device for control.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.It must be able to change its direction and move as directed and notify if there is obstacle in the path.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles,and it should have an alternate mode for control from a device.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.It must be able to change its direction and move as directed and notify if there is obstacle in the path.
  
 
 
