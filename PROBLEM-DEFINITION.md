@@ -7,7 +7,7 @@ CLIENT- MADHU ASUNDI
 
  S.NO|QUESTIONS|ANSWER|CATEGORY
 -|-|-|-
-1|What type of gesture controlled bot do you desire?|canon shooting bot| OBJECTIVE
+1|What type of gesture controlled bot do you desire?|gesture based wheelchair| OBJECTIVE
 2|People of what age will be using it?|As it is a museum, people of a vast age range will be using it|OBJECTIVE
 3|What other types of controls would you like the bot to have?|It must also be controlled by an android device.|OBJECTIVE
 4|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 10 inch * 10 inch *10 inch|CONSTRAINT
@@ -29,11 +29,11 @@ It must also be possible to control it through an android phone|Wireless technol
 ## LIST OF OBJECTIVES
 1. wheelchair must be able to sense the obstacle.
 
-2. The bot must be User friendly.
+2. The wheelchair must be User friendly.
 
-3. Bot should be gesture controlled. 
+3. wheelchair should be gesture controlled. 
 
-4. The bot must have an alternate device control.
+4. The wheelchair must have an alternate device control.
 
 ## PAIRWISE COMPARISON CHART
 
@@ -65,14 +65,14 @@ Design a gesture based wheelchair for a museum, it must be user friendly and mus
 
 4. The device should be ready with 4 months.
 ## Problem definition version 1.2
-Design a gesture based robot for a museum, it must be user friendly and must shoot cannon balls when commanded,and it should have an alternate device for control.It must have dimensions 10 *10 *10 inch,weighing not more than 2kg,the total budget should not exceed more than Rs.4000.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstaclesand it should have an alternate device for control.It must have dimensions 10 *10 *10 inch,weighing not more than 2kg,the total budget should not exceed more than Rs.4000.
  
 ## LIST OF FUNCTIONS
 
 
 1. The device should be able to change it's direction.
 
-2. It must be able to aim at a target.
+2. It must be able to move as directed.
 
 3. It must notify if there is obstacle in the path.
 
@@ -80,7 +80,7 @@ Design a gesture based robot for a museum, it must be user friendly and must sho
 
 ## Problem definition version 1.3
 
-Design a gesture based robot for a museum, it must be user friendly and must shoot cannon balls when commanded,and it should have an alternate device for control.It must have dimensions 10 *10 *10 inch,weighing not more than 2kg,the total budget should not exceed more than Rs.4000.It must be able to change its direction and aim at the target and notify once the cannon is shot.The absence of cannon balls must be indicated to the user.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles,and it should have an alternate device for control.It must have dimensions 10 *10 *10 inch,weighing not more than 2kg,the total budget should not exceed more than Rs.4000.It must be able to change its direction and move as directed and notify if there is obstacle in the path.The absence of cannon balls must be indicated to the user.
  
 
 
