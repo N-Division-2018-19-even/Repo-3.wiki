@@ -7,7 +7,7 @@ CLIENT- MADHU ASUNDI
 
  S.NO|QUESTIONS|ANSWER|CATEGORY
 -|-|-|-
-1|What type of gesture controlled bot do you desire?|gesture based wheelchair| OBJECTIVE
+1|What type of gesture controlled bot do you desire?|Gesture based wheelchair| OBJECTIVE
 2|People of what age will be using it?|As it is a museum, people of a vast age range will be using it|OBJECTIVE
 3|What other types of controls would you like the bot to have?|It must also be controlled by an android device.|OBJECTIVE
 4|What are the dimensions you want the bot to exhibit?| The maximum dimensions are 20 inch * 20 inch *20 inch|CONSTRAINT
