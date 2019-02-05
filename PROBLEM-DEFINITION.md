@@ -14,7 +14,7 @@ CLIENT- MADHU ASUNDI
 5|What is the budget of the device?|The device should not cost more that Rs.4000|CONSTRAINT
 6|What should the weight of the device be?|The device should not weigh more than 4 kg|CONSTRAINT
 7|Till when should the device be ready?| The device should be ready within 4 months|CONSTRAINT
-8|What other functions do you want the device to do?|The device must be able to change the direction and it must indicate or reload once the cannon is launched|FUNCTION
+8|What other functions do you want the device to do?|The device must be able to change the direction, must be able to move as directed and notify if there is any obstacle in the path.|FUNCTION
 9|What range of control would you like the bot to have?|As it will be used in a museum,it should have maximum range.|FUNCTION
 
 ## OBSERVATIONS FROM SURVEY
