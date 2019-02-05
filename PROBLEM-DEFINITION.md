@@ -23,7 +23,7 @@ OBSERVATION FROM SURVEY|REQUIREMENTS
 The wheelchair will be used by a vast age group of people|The wheelchair must be user friendly. 
 The wheelchair must sense the obstacles in the path|It must sense the presence of obstacle.
 The gestures must be used to move the device|Individual hand gestures should be allotted for its movement. 
-It is a gesture based bot| Sensors are required to sense gestures.
+It is a gesture based wheelchair| Sensors are required to sense gestures.
 It must also be possible to control it through an android phone|Wireless technology is required.
 
 ## LIST OF OBJECTIVES
