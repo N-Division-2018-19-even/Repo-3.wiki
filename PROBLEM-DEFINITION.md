@@ -20,8 +20,8 @@ CLIENT- MADHU ASUNDI
 ## OBSERVATIONS FROM SURVEY
 OBSERVATION FROM SURVEY|REQUIREMENTS
 -|-
-The bot will be used by a vast age group of people|The bot must be user friendly. 
-The bot must sense the cannon ball and indicate in its absence|It must sense the presence of cannon balls.
+The wheelchair will be used by a vast age group of people|The wheelchair must be user friendly. 
+The wheelchair must sense the obstacles in the path|It must sense the presence of obstacle.
 The gestures must be used to move the device|Individual hand gestures should be allotted for its movement. 
 It is a gesture based bot| Sensors are required to sense gestures.
 It must also be possible to control it through an android phone|Wireless technology is required.
