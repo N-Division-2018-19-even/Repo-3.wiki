@@ -57,15 +57,15 @@ Alternate device control|0|0|0|*|0
 Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacle,and it should have an alternate device for control.
 
 ## LIST OF CONSTRAINTS
-1. Maximum dimension are 10inch * 10inch * 10inch.
+1. Maximum dimension are 20inch * 20inch * 20inch.
 
 2. The total budget should not be more than Rs.4000.
 
-3. The total weight should not exceed more than 2kg.
+3. The total weight should not exceed more than 4kg.
 
 4. The device should be ready with 4 months.
 ## Problem definition version 1.2
-Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstaclesand it should have an alternate device for control.It must have dimensions 10 *10 *10 inch,weighing not more than 2kg,the total budget should not exceed more than Rs.4000.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles and it should have an alternate device for control.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.
  
 ## LIST OF FUNCTIONS
 
@@ -76,11 +76,10 @@ Design a gesture based wheelchair for a museum, it must be user friendly and mus
 
 3. It must notify if there is obstacle in the path.
 
-4. It must notify if there are no cannon balls for shooting.
 
 ## Problem definition version 1.3
 
-Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles,and it should have an alternate device for control.It must have dimensions 10 *10 *10 inch,weighing not more than 2kg,the total budget should not exceed more than Rs.4000.It must be able to change its direction and move as directed and notify if there is obstacle in the path.The absence of cannon balls must be indicated to the user.
+Design a gesture based wheelchair for a museum, it must be user friendly and must sense obstacles,and it should have an alternate device for control.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.It must be able to change its direction and move as directed and notify if there is obstacle in the path.
  
 
 
