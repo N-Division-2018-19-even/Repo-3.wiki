@@ -80,7 +80,7 @@ Design a gesture based crane for a museum, it must be user friendly and must hav
 
 2. The device should be able to change it's direction.
 
-3.The device should be able to move.
+3. The device should be able to move.
 
 4. It must notify if there is obstacle in the path.
 
