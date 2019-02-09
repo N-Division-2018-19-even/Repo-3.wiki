@@ -87,7 +87,7 @@ Design a gesture based crane for a museum, it must be user friendly and must hav
 
 ## Problem definition version 1.3
 
-Design a gesture based crane for a museum, it must be user friendly and must have maximum range of gesture control,and it should have an alternate mode for control from a device.It must have dimensions 10 *10 *15 inch,weighing not more than 3kg and and must be able to pick and place the object of upto 30 grams,the total budget should not exceed more than Rs.4000.It must be able to change its direction and must have maximum range. It must notify if there is any obstacle in the path.
+# Design a gesture based crane for a museum, it must be user friendly and must have maximum range of gesture control,and it should have an alternate mode for control from a device.It must have dimensions 10 *10 *15 inch,weighing not more than 3kg and and must be able to pick and place the object of upto 30 grams,the total budget should not exceed more than Rs.4000.It must be able to change its direction and must have maximum range. It must notify if there is any obstacle in the path.
  
 
 
