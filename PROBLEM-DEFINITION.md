@@ -30,7 +30,8 @@ It must also be possible to control it through an android phone|Wireless technol
 Crane arm must be able to pick and place objects|Link mechanism is required.
 
 ## LIST OF OBJECTIVES
-1. Crane must be able to pick and place objects.
+
+1. It must have maximum range.
 
 2. The crane must be User friendly.
 
@@ -40,9 +41,9 @@ Crane arm must be able to pick and place objects|Link mechanism is required.
 
 ## PAIRWISE COMPARISON CHART
 
-Objectives | Pick and place | User friendly | Gesture controlled|Alternate device control|Score
+Objectives | maximum range | User friendly | Gesture controlled|Alternate device control|Score
 -|-|-|-|-|-
-Pick and place | * |0 |0|1|1
+maximum range | * |0 |0|1|1
 User friendly| 1|* |0|1|2
 Gesture controlled| 1 |1 |*|1|3
 Alternate device control|0|0|0|*|0
@@ -52,38 +53,41 @@ Alternate device control|0|0|0|*|0
 
 2.User friendly.
 
-3.Pick and place.
+3.maximum range.
 
 4.Alternate device control.
 
 ## Problem definition version 1.1
-Design a gesture based crane for a museum, it must be user friendly and must be able to pick and place objects,and it should have an alternate mode for control from a device.
+Design a gesture based crane for a museum, it must be user friendly and must have maximum range of gesture control,and it should have an alternate mode for control from a device.
 
 ## LIST OF CONSTRAINTS
-1. Maximum dimension are 20inch * 20inch * 20inch.
+1. Maximum dimension are 10inch * 10inch * 15inch.
 
 2. The total budget should not be more than Rs.4000.
 
-3. The total weight should not exceed more than 4kg.
+3. The total weight should not exceed more than 3kg.
 
 4. The device should be ready with 4 months.
+
+5. It must be able to pick and place objects of upto 30 grams.
+
 ## Problem definition version 1.2
-Design a gesture based crane for a museum, it must be user friendly and must be able to pick and place objects,and it should have an alternate mode for control from a device.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.
+Design a gesture based crane for a museum, it must be user friendly and must have maximum range of gesture control,and it should have an alternate mode for control from a device.It must have dimensions 10 *10 *15 inch,weighing not more than 3kg,the total budget should not exceed more than Rs.4000 and must be able to pick and place the object of upto 30 grams.
  
 ## LIST OF FUNCTIONS
 
+1. Crane must be able to pick and place objects.
 
-1. The device should be able to change it's direction.
+2. The device should be able to change it's direction.
 
-2. It must have maximum range.
+3.The device should be able to move.
 
-3. It must notify if there is obstacle in the path.
-4. It must be able to pick and place objects of upto 500 grams.
+4. It must notify if there is obstacle in the path.
 
 
 ## Problem definition version 1.3
 
-Design a gesture based crane for a museum, it must be user friendly and must be able to pick and place objects,and it should have an alternate mode for control from a device.It must have dimensions 20 *20 *20 inch,weighing not more than 4kg,the total budget should not exceed more than Rs.4000.It must be able to change its direction and must have maximum range. It must notify if there is any obstacle in the path and must be able to pick and place objects of upto 500 grams.
+Design a gesture based crane for a museum, it must be user friendly and must have maximum range of gesture control,and it should have an alternate mode for control from a device.It must have dimensions 10 *10 *15 inch,weighing not more than 3kg and and must be able to pick and place the object of upto 30 grams,the total budget should not exceed more than Rs.4000.It must be able to change its direction and must have maximum range. It must notify if there is any obstacle in the path.
  
 
 
