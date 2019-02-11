@@ -9,9 +9,9 @@
 
 |USER|SYSTEM|
 |-|-|
-|Switch the device on|The device starts on|
+|Switch the device on|The device startsw|
 |Provide signals through gestures|Move according to the gestures given|
-|      |Senses the obstacle|
+|      |Sense the obstacle|
 |       |Notify the user|
 |       |Lift the object.|
 |Move the bot through gestures.|Moves with the obstacle hooked in crane arm.|
