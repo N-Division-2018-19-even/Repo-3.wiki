@@ -1,5 +1,5 @@
 ## MAIN FUNCTIONS
-1. Gesture control.
+1. Gesture control propagation.
  
 2. LED indication by sensing of obstacles.
 
