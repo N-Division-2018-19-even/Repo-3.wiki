@@ -1,7 +1,7 @@
 ## MAIN FUNCTIONS
-1. Gesture control propagation.
+1. Gesture controlled propagation.
  
-2. LED indication by sensing of obstacles.
+2. Notify the user by sensing of obstacles.
 
 3. Lifting obstacle and placing it when stopped.
 
