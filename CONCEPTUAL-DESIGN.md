@@ -1,5 +1,5 @@
 ## BLACK BOX REPRESENTATION
-![](![black box](https://user-images.githubusercontent.com/46929012/52584651-9eef6680-2e58-11e9-8087-8d29918e4abd.png))
+![](https://user-images.githubusercontent.com/46929012/52584651-9eef6680-2e58-11e9-8087-8d29918e4abd.png)
 
 ## MAIN FUNCTIONS
 1. Gesture controlled propagation.
@@ -23,5 +23,5 @@
 
 ## FUNCTIONAL TREE
 
-![](![function tree](https://user-images.githubusercontent.com/46929012/52581881-dc9cc100-2e51-11e9-9ef4-de29160d1743.png))
+![](https://user-images.githubusercontent.com/46929012/52581881-dc9cc100-2e51-11e9-9ef4-de29160d1743.png)
 
