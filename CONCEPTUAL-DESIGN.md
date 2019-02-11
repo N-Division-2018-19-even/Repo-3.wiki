@@ -9,7 +9,7 @@
 
 |USER|SYSTEM|
 |-|-|
-|Switch the device on|The device startsw|
+|Switch the device on|The device starts|
 |Provide signals through gestures|Move according to the gestures given|
 |      |Sense the obstacle|
 |       |Notify the user|
