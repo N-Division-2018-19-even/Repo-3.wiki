@@ -1,3 +1,10 @@
+## MAIN FUNCTIONS
+1. Gesture control.
+ 
+2. LED indication by sensing of obstacles.
+
+3. Lifting obstacle and placing it when stopped.
+
 ## USER INTERACTION-SYSTEM BEHAVIOR TABLE
 
 |USER|SYSTEM|
