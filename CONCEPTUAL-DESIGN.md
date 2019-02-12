@@ -24,12 +24,11 @@
 |       |Notify the user|
 |       |Lift the object.|
 
-#PLACE OBSTACLE
+# PLACE OBSTACLE
 |USER|SYSTEM|
 |-|-|
-
 |Move the bot through gestures.|Moves with the object hooked in crane arm.|
-|Stops giving gestures |Stops|
+|Stops giving gestures when the bot is at the place where the obstacle is to be dropped. |Stops|
 |        |Places the object.|
 
 ## FUNCTIONAL TREE
