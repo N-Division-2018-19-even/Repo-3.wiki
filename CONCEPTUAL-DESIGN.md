@@ -9,16 +9,27 @@
 3. Lifting obstacle and placing it when stopped.
 
 ## USER INTERACTION-SYSTEM BEHAVIOR TABLE
+# MOVEMENT
 
 |USER|SYSTEM|
 |-|-|
 |Switch the device on|The device starts|
 |Provide signals through gestures|Move according to the gestures given|
-|      |Sense the obstacle|
+
+# OBSTACLE NOTIFICATION
+|USER|SYSTEM|
+|-|-|
+| Provide gestures so that the bot reaches the obstacle.     |Sense the obstacle|
+| |Stop|
 |       |Notify the user|
 |       |Lift the object.|
+
+#PLACE OBSTACLE
+|USER|SYSTEM|
+|-|-|
+
 |Move the bot through gestures.|Moves with the object hooked in crane arm.|
-|Stops giving gestures|Stops|
+|Stops giving gestures |Stops|
 |        |Places the object.|
 
 ## FUNCTIONAL TREE
