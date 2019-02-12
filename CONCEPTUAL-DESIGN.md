@@ -23,4 +23,6 @@
 
 ## FUNCTIONAL TREE
 
+![function tree](https://user-images.githubusercontent.com/46929012/52624645-32667d00-2ed5-11e9-9a32-e9133bb4ddae.png)
+
 
