@@ -17,7 +17,7 @@
 |      |Sense the obstacle|
 |       |Notify the user|
 |       |Lift the object.|
-|Move the bot through gestures.|Moves with the obstacle hooked in crane arm.|
+|Move the bot through gestures.|Moves with the object hooked in crane arm.|
 |Stops giving gestures|Stops|
 |        |Places the object.|
 
