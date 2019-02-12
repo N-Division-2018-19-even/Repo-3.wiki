@@ -1,5 +1,5 @@
 ## BLACK BOX REPRESENTATION
-![](https://user-images.githubusercontent.com/46929012/52584651-9eef6680-2e58-11e9-8087-8d29918e4abd.png)
+![black box](https://user-images.githubusercontent.com/46929012/52626287-def62e00-2ed8-11e9-9189-8474b8d8f68f.png)
 
 ## MAIN FUNCTIONS
 1. Gesture controlled propagation.
