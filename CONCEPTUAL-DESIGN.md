@@ -27,4 +27,4 @@
 
 ## GLASS BOX REPRESENTATION
 
-![](![glass box](https://user-images.githubusercontent.com/46929012/52626405-1f55ac00-2ed9-11e9-8e9a-d614ff264c7d.png))
+![glass box](https://user-images.githubusercontent.com/46929012/52626405-1f55ac00-2ed9-11e9-8e9a-d614ff264c7d.png)
