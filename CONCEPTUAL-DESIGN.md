@@ -25,4 +25,6 @@
 
 ![function tree](https://user-images.githubusercontent.com/46929012/52624645-32667d00-2ed5-11e9-9a32-e9133bb4ddae.png)
 
+## GLASS BOX REPRESENTATION
 
+![](![glass box](https://user-images.githubusercontent.com/46929012/52626405-1f55ac00-2ed9-11e9-8e9a-d614ff264c7d.png))
