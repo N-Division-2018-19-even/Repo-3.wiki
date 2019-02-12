@@ -24,7 +24,7 @@
 |       |Notify the user|
 |       |Lift the object.|
 
-# PLACE OBSTACLE
+# PLACE OBJECT
 |USER|SYSTEM|
 |-|-|
 |Move the bot through gestures.|Moves with the object hooked in crane arm.|
