@@ -42,14 +42,14 @@
 
 ## MORPHOLOGICAL CHART
 
-|FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE|
 
-|-|-|-|-|
+FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE
 
-|MOVEMENT |Chain drives|4-wheeled structure|3-wheeled structure|
+-|-|-|-
 
-|INDICATION|LED lights | Buzzer|  |
+MOVEMENT|Chain drives|4-wheeled structure|3-wheeled structure
 
-|PICK AND PLACE OBSTACLE| Linkage arm| Scissor arm|
+INDICATION|LED lights|Buzzer|  
 
+PICK AND PLACE OBSTACLE|Linkage arm|Scissor arm| 
 
