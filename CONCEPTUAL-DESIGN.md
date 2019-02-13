@@ -50,6 +50,6 @@ NOTIFY USER|LED light|Buzzer| |
 PICKING AND PLACING THE OBSTACLE|Linkage arm|Scissor mechanism| Pulley mechanism|
 
 ## CONCEPTS
-![](![concept 1](https://user-images.githubusercontent.com/46936484/52696085-242b6600-2f94-11e9-8649-f5ce31a24c46.png))
+![CONCEPT 1](![concept 1](https://user-images.githubusercontent.com/46936484/52696085-242b6600-2f94-11e9-8649-f5ce31a24c46.png))
 
 
