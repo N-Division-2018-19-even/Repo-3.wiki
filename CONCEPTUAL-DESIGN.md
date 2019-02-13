@@ -22,11 +22,11 @@
 | Provide gestures so that the bot reaches the obstacle.     |Sense the obstacle|
 | |Stop|
 |       |Notify the user|
-|       |Lift the object.|
 
 # PLACE OBJECT
 |USER|SYSTEM|
 |-|-|
+|       |Lift the object.|
 |Move the bot through gestures.|Moves the object.|
 |Stops giving gestures when the bot is at the place where the object is to be dropped. |Stops|
 |        |Places the object.|
