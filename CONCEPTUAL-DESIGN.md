@@ -44,12 +44,6 @@
 
 
 FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE
-
 -|-|-|-
-
-MOVEMENT|Chain drives|4-wheeled structure|3-wheeled structure
-
-INDICATION|LED lights|Buzzer|  
-
-PICK AND PLACE OBSTACLE|Linkage arm|Scissor arm| 
+MOVEMENT|Chain drive|4-wheeled structure|3-wheeled structure
 
