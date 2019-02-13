@@ -38,3 +38,18 @@
 ## GLASS BOX REPRESENTATION
 
 ![glass box](https://user-images.githubusercontent.com/46929012/52626405-1f55ac00-2ed9-11e9-8e9a-d614ff264c7d.png)
+
+
+## MORPHOLOGICAL CHART
+
+|FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE|
+
+|-|-|-|-|
+
+|MOVEMENT |Chain drives|4-wheeled structure|3-wheeled structure|
+
+|INDICATION|LED lights | Buzzer|  |
+
+|PICK AND PLACE OBSTACLE| Linkage arm| Scissor arm|
+
+
