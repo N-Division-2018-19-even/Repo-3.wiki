@@ -84,6 +84,8 @@ Design a gesture based crane for a museum, it must be user friendly and must hav
 
 4. It must notify if there is obstacle in the path.
 
+5. the device should be gestured controlled.
+
 
 ## Problem definition version 1.3
 
