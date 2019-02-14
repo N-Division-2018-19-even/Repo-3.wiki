@@ -1,7 +1,15 @@
 ## weightage for stated objectives
 |objectives | weightage |
 |-|-|
-|maximum range| 6|
-|easy to use|7|
-|gesture control |8|
-|alternative device control|4 |
+|Maximum range| 6|
+|Easy to use|7|
+|Gesture control |8|
+|Alternative device control|4 |
+
+## PUGH CHART
+|objectives|weightage| design idea 1| design idea 2| design idea 3 |design idea 4 |
+|-|-|-|-|-|-|
+|maximum range | 6 |   |DATUM |   |   |
+|Easy to use| 7 |   | DATUM  |    |   |  |
+|Gesture control| 8|   |  DATUM    |    |   |
+|Alternate device control| 4|   |  DATUM |  |   |
