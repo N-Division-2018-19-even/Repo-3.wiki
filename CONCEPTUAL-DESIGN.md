@@ -5,7 +5,7 @@
 ## MAIN FUNCTIONS
 1. Gesture controlled propagation.
  
-2. Notify the user by sensing of obstacles.
+2. Notify the user by sensing of object.
 
 3. Lifting obstacle and placing it when stopped.
 
@@ -20,7 +20,7 @@
 # OBSTACLE NOTIFICATION
 |USER|SYSTEM|
 |-|-|
-| Provide gestures so that the bot reaches the obstacle.     |Sense the obstacle|
+| Provide gestures so that the bot reaches the object.     |Sense the object|
 | |Stop|
 |       |Notify the user|
 
@@ -43,12 +43,25 @@
 
 ## MORPHOLOGICAL CHART
 
+## FUNCTION-MOVEMENT
 
-FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE
+SUB-FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE
 -|-|-|-
-MOVEMENT|Chain drive|4-wheeled structure|3-wheeled structure
-NOTIFY USER|LED light|Buzzer| |
-PICKING AND PLACING THE OBSTACLE|Linkage arm|Scissor mechanism| Pulley mechanism|
+SENSING GESTURES|Gyroscopic sensor|Accelerometer|IR sensor
+MOVEMENT|Chain drives|4 wheeled structure|3 wheeled structure |
+
+##FUNCTION-SENSING OBJECT
+
+SUB-FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE
+-|-|-|-
+SENSING THE OBJECT|Proximity sensor|IR sensor| |
+NOTIFYING THE USER|LED|Buzzer|  |
+
+##FUNCTION-PICKING AND PLACING OBJECT
+
+SUB-FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE
+-|-|-|-
+PICKING AND PLACING THE OBSTACLE|Linkage arm|Scissor mechanism| Pulley mechanism
 
 ## CONCEPTS
 ![CONCEPT 1](![concept 1](https://user-images.githubusercontent.com/46936484/52696085-242b6600-2f94-11e9-8649-f5ce31a24c46.png))
