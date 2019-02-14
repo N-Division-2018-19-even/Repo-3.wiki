@@ -1,6 +1,7 @@
 ## weightage for stated objectives
 |objectives | weightage |
 |-|-|
-|safety|6|
-|ease of use| 7|
-|portability| 4|
+|maximum range| 6|
+|easy to use|7|
+|gesture control |8|
+|alternative device control|4 |
