@@ -28,7 +28,7 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 1|Alternate device control|-4|Controlling a pulley drive will require more control than linkage
 3|MAXIMUM RANGE|0|Both the designs will have the same range.
 3|EASY USAGE|-7|The design 3 is based on scissor mechanism,the crane arm is less voluntary.
-3|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a pulley system would be more complicated.
-3|Alternate device control|-4|COntrolling a pulley drive will require more control than linkage.
+3|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a scissor mechanized crane arm would be more complicated, as it is comparatively less voluntary.
+3|Alternate device control|-4|COntrolling a scissor will require more control than linkage.
 
 
