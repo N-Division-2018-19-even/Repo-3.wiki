@@ -64,7 +64,7 @@ SUB-FUNCTION|1ST ALTERNATIVE|2ND ALTERNATIVE|3RD ALTERNATIVE
 PICKING AND PLACING THE OBSTACLE|Linkage arm|Scissor mechanism| Pulley mechanism
 
 ## CONCEPTS
-![CONCEPT 1](![concept 1](https://user-images.githubusercontent.com/46936484/52696085-242b6600-2f94-11e9-8649-f5ce31a24c46.png))
+![]( ![design 1bb](https://user-images.githubusercontent.com/46929012/52836206-d5a2d680-310f-11e9-9b6b-a62b4315e4a3.jpg))
 
 CONCEPT 2-
 ![](![concept 2](https://user-images.githubusercontent.com/46936484/52696403-f5fa5600-2f94-11e9-96d0-f07f5a06679d.png))
