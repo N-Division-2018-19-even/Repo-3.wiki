@@ -69,7 +69,8 @@ CONCEPT 1
 ![]( ![design 1bb](https://user-images.githubusercontent.com/46929012/52836206-d5a2d680-310f-11e9-9b6b-a62b4315e4a3.jpg))
 
 CONCEPT 2
-![](![concept 2](https://user-images.githubusercontent.com/46936484/52696403-f5fa5600-2f94-11e9-96d0-f07f5a06679d.png))
+
+![](![design 2 e](https://user-images.githubusercontent.com/46929012/52836372-5366e200-3110-11e9-84f3-c7cc810f1040.jpg))
 
 CONCEPT 3 
 
