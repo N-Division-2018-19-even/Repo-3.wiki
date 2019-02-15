@@ -35,4 +35,13 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 4|GESTURE CONTROL|0|Both of them are gesture controlled.
 4|Alternate device control|0|controlling both is almost the same
 
+## Sub System list
+
+|S.I |  Sub System name|
+|-|-|
+|1| Movement|
+|2|Indication|
+|3| Placing the object|
+
+
 
