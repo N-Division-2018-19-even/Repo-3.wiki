@@ -11,7 +11,7 @@
 |-|-|-|-|-|-|
 |Maximum range | 6 | 0 |DATUM | 0  | 0  |
 |Easy to use| 7 | - | DATUM  |  - |  - |  
-|Gesture control| 8|  -| DATUM | 0  |  0  |   
+|Gesture control| 8|  -| DATUM | 0  |  0 |   
 |Alternate device control| 4| -  |  DATUM | - |  0 |
 |Positive score||0|0|0|0|
 |Negative score||-15|0|-11|-7|
@@ -30,5 +30,9 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 3|EASY USAGE|-7|The design 3 is based on scissor mechanism,the crane arm is less voluntary.
 3|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a scissor mechanized crane arm would be more complicated, as it is comparatively less voluntary.
 3|Alternate device control|-4|COntrolling a scissor will require more control than linkage.
+4|MAXIMUM RANGE|0|Both the designs will have the same range.
+4|EASY USAGE|-7|The design 4 is based on 4 linkage mechanism,, which is less convenient than 5 linkage mechanism.
+4|GESTURE CONTROL|0|Both of them are gesture controlled.
+4|Alternate device control|0|controlling both is almost the same
 
 
