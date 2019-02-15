@@ -74,7 +74,7 @@ CONCEPT 2
 
 CONCEPT 3 
 
-![](![whatsapp image 2019-02-14 at 6 00 20 pm](https://user-images.githubusercontent.com/46929012/52792134-a5682300-3090-11e9-9d9f-7b9099bbc585.jpeg))
+![](![design 3 e](https://user-images.githubusercontent.com/46929012/52836481-b5bfe280-3110-11e9-9e02-bab03730c732.jpg))
 
 CONCEPT 4
 
