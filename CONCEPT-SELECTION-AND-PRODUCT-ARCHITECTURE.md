@@ -17,7 +17,7 @@
 |Negative score||-15|0|-11|-7|
 |Total score||-15|0|-11|-7|
 
-##JUSTIFICATION
+## JUSTIFICATION
 
 ## JUSTIFICATION OF PUGH CHART-
 
