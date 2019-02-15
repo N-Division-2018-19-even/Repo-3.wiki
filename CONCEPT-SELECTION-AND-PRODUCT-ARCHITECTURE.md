@@ -10,6 +10,9 @@
 |Objectives|Weightage| Design idea 1| Design idea 2| Design idea 3 |Design idea 4 |
 |-|-|-|-|-|-|
 |Maximum range | 6 | 0 |DATUM | 0  | 0  |
-|Easy to use| 7 | ++ | DATUM  |  -  |  - |  
+|Easy to use| 7 | - | DATUM  |  - |  - |  
 |Gesture control| 8|  0 | DATUM | 0  |  0  |   
-|Alternate device control| 4|   |  DATUM |  |   |
+|Alternate device control| 4| -  |  DATUM | - |  0 |
+|Positive score||0|0|0|0|
+|Negative score||-7|0|-11|-7|
+|Total score||-7|0|-11|-7|
