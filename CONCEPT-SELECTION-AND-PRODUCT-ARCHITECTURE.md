@@ -39,9 +39,11 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 |S.I |  Sub System name|
 |-|-|
-|1| Movement|
-|2|Indication|
-|3| Placing the object|
+|1|Movement|
+|2|Receiver|
+|3|Gesture glove|
+|4|Crane arm and control |
+|5|Sensor|
 
 
 
