@@ -17,15 +17,18 @@
 |Negative score||-15|0|-11|-7|
 |Total score||-15|0|-11|-7|
 
-## JUSTIFICATION
 
 ## JUSTIFICATION OF PUGH CHART-
 
 DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
-1|MAXIMUM RANGE|0|Both the designe will have the same range.
+1|MAXIMUM RANGE|0|Both the designs will have the same range.
 1|EASY USAGE|-7|The design 1 is based on pulley, whose thread can sometimes get entangled.
-1|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a pulley system would be more complicated.
-1|Alternate device control|-4|COntrolling a pulley drive will require more control than linkage.
+1|GESTURE CONTROL|-8|Both of them are gesture controlled,but controlling a pulley system would be more complicated.
+1|Alternate device control|-4|Controlling a pulley drive will require more control than linkage
+3|MAXIMUM RANGE|0|Both the designs will have the same range.
+3|EASY USAGE|-7|The design 3 is based on scissor mechanism,the crane arm is less voluntary.
+3|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a pulley system would be more complicated.
+3|Alternate device control|-4|COntrolling a pulley drive will require more control than linkage.
 
 
