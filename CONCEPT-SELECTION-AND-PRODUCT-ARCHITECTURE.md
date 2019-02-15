@@ -11,10 +11,21 @@
 |-|-|-|-|-|-|
 |Maximum range | 6 | 0 |DATUM | 0  | 0  |
 |Easy to use| 7 | - | DATUM  |  - |  - |  
-|Gesture control| 8|  0 | DATUM | 0  |  0  |   
+|Gesture control| 8|  -| DATUM | 0  |  0  |   
 |Alternate device control| 4| -  |  DATUM | - |  0 |
 |Positive score||0|0|0|0|
-|Negative score||-7|0|-11|-7|
-|Total score||-7|0|-11|-7|
+|Negative score||-15|0|-11|-7|
+|Total score||-15|0|-11|-7|
 
 ##JUSTIFICATION
+
+## JUSTIFICATION OF PUGH CHART-
+
+DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
+-|-|-|-
+1|MAXIMUM RANGE|0|Both the designe will have the same range.
+1|EASY USAGE|-7|The design 1 is based on pulley, whose thread can sometimes get entangled.
+1|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a pulley system would be more complicated.
+1|Alternate device control|-4|COntrolling a pulley drive will require more control than linkage.
+
+
