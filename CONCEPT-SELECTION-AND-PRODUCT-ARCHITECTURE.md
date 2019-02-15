@@ -16,3 +16,5 @@
 |Positive score||0|0|0|0|
 |Negative score||-7|0|-11|-7|
 |Total score||-7|0|-11|-7|
+
+##JUSTIFICATION
