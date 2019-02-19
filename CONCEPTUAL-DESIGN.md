@@ -66,6 +66,7 @@ PICKING AND PLACING THE OBSTACLE|Linkage arm|Scissor mechanism| Pulley mechanism
 ## CONCEPTS
 
 CONCEPT 1
+
  ![design 1bb](https://user-images.githubusercontent.com/46929012/52836206-d5a2d680-310f-11e9-9b6b-a62b4315e4a3.jpg)
 
 CONCEPT 2
@@ -80,3 +81,6 @@ CONCEPT 4
 
 ![design 4 e](https://user-images.githubusercontent.com/46929012/52836567-249d3b80-3111-11e9-9bb3-b0da76caeaa0.jpg)
 
+CONCEPT 5
+
+![design 5](https://user-images.githubusercontent.com/46929012/53038494-e900c980-34a2-11e9-9330-583d82d7b0b0.jpg)
