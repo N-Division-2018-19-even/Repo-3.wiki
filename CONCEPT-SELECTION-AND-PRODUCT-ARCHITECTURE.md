@@ -7,15 +7,15 @@
 |Alternative device control|4 |
 
 ## PUGH CHART
-|Objectives|Weightage| Design idea 1| Design idea 2| Design idea 3 |Design idea 4 |
-|-|-|-|-|-|-|
-|Maximum range | 6 | 0 |DATUM | 0  | 0  |
-|Easy to use| 7 | - | DATUM  |  - |  - |  
-|Gesture control| 8|  -| DATUM | 0  |  0 |   
-|Alternate device control| 4| -  |  DATUM | - |  0 |
-|Positive score||0|0|0|0|
-|Negative score||-15|0|-11|-7|
-|Total score||-15|0|-11|-7|
+|Objectives|Weightage| Design idea 1| Design idea 2| Design idea 3 |Design idea 4 | Design idea 5|
+|-|-|-|-|-|-|-|
+|Maximum range | 6 | 0 |DATUM | 0  | 0  | 0|
+|Easy to use| 7 | - | DATUM  |  - |  - |  +|
+|Gesture control| 8|  -| DATUM | 0  |  0 | 0| 
+|Alternate device control| 4| -  |  DATUM | - |  0 |0|
+|Positive score||0|0|0|0|7|
+|Negative score||-15|0|-11|-7|0|
+|Total score||-15|0|-11|-7|7|
 
 
 ## JUSTIFICATION OF PUGH CHART-
@@ -34,6 +34,11 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 4|EASY USAGE|-7|The design 4 is based on 4 linkage mechanism,, which is less convenient than 5 linkage mechanism.
 4|GESTURE CONTROL|0|Both of them are gesture controlled.
 4|Alternate device control|0|controlling both is almost the same
+5|MAXIMUM RANGE|0|Both the designs will have the same range.
+5|EASY USAGE|7|The design 5 is based on a 6 linkage-pulley hybrid, which is more easier to use that a 5 linkage mechanism..
+5|GESTURE CONTROL|0|Both of them are gesture controlled.
+5|Alternate device control|0|controlling both is almost the same
+
 
 ## Sub System list
 
