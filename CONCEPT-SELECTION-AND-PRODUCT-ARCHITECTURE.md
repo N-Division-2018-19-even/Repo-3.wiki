@@ -58,38 +58,52 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 |5|Sensor|
 
 # System interaction details table
-**Sub System 4**
+**Sub System 5**
 
--|Sub System 1|Sub System 2|Sub System 3|
--|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
+-|Sub System 1|Sub System 2|Sub System 3|Sub system 4
+-|-|-|-|-
+Data Interaction|||||
+Material Interaction|||||
+Energy Interaction|||||
+
+
+**Sub System **
+
+-|Sub System 1|Sub System 2|Sub System 3|Sub system 5
+-|-|-|-|-
+Data Interaction|||||
+Material Interaction|||||
+Energy Interaction|||||
+
+
 
 **Sub System 3**
 
--|Sub System 1|Sub System 2|Sub System 4|
--|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
+-|Sub System 1|Sub System 2|Sub System 4|Sub system 5
+-|-|-|-|-
+Data Interaction|||||
+Material Interaction|||||
+Energy Interaction|||||
+
+
 
 **Sub System 2**
 
--|Sub System 1|Sub System 3|Sub System 4|
--|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
+-|Sub System 1|Sub System 3|Sub System 4|Sub system 5
+-|-|-|-|-
+Data Interaction|||||
+Material Interaction|||||
+Energy Interaction|||||
+
+
 
 **Sub System 1**
 
--|Sub System 2|Sub System 3|Sub System 4|
--|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
-
+-|Sub System 2|Sub System 3|Sub System 4|Sub system 5
+-|-|-|-|-
+Data Interaction|||||
+Material Interaction|||||
+Energy Interaction|||||
 
 
 
