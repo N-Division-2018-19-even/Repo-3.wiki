@@ -57,5 +57,40 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 |4|Crane arm and control |
 |5|Sensor|
 
+# System interaction details table
+**Sub System 4**
+
+-|Sub System 1|Sub System 2|Sub System 3|
+-|-|-|-
+Data Interaction||||
+Material Interaction||||
+Energy Interaction||||
+
+**Sub System 3**
+
+-|Sub System 1|Sub System 2|Sub System 4|
+-|-|-|-
+Data Interaction||||
+Material Interaction||||
+Energy Interaction||||
+
+**Sub System 2**
+
+-|Sub System 1|Sub System 3|Sub System 4|
+-|-|-|-
+Data Interaction||||
+Material Interaction||||
+Energy Interaction||||
+
+**Sub System 1**
+
+-|Sub System 2|Sub System 3|Sub System 4|
+-|-|-|-
+Data Interaction||||
+Material Interaction||||
+Energy Interaction||||
+
+
+
 
 
