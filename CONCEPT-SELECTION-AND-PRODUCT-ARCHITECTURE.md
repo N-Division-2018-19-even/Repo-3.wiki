@@ -60,9 +60,9 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 # System interaction details table
 
-**Sub System 3(CRANE ARM AND CONTROL) **
+ ##Sub System 3(CRANE ARM AND CONTROL) 
 
--|Sub System 1|Sub System 2|
+-|Sub System 1(Movement and sense)|Sub System 2(Gesture glove)|
 -|-|-|
 Data Interaction|-|Data is received and sent to crane arm.||
 Material Interaction|-|-|
@@ -70,9 +70,9 @@ Energy Interaction|-|-|
 Spatial interaction|The crane arm system will be kept above the movement system|-|
 
 
-**Sub System 2**
+## Sub System 2(GESTURE GLOVE)
 
-|-|Sub System 1|Sub System 3|
+|-|Sub System 1(Movement and sense)|Sub System 3(Crane arm and control)|
 |-|-|-|
 |Data Interaction|Gesture based movement requires data transfer.|Data is sent from gesture glove to the arm to take its task into action.|
 |Material Interaction|-|-|
@@ -82,9 +82,9 @@ Spatial interaction|The crane arm system will be kept above the movement system|
 
 
 
-**Sub System 1**
+## Sub System 1(MOVEMENT AND SENSE)
 
-|-|Sub System 2|Sub System 3|
+|-|Sub System 2(Gesture glove)|Sub System 3(Crane arm and control)|
 |-|-|-|
 |Data Interaction|movement gesture is received|gesture based movement requires  data transfer|
 |Material Interaction|-|-|
