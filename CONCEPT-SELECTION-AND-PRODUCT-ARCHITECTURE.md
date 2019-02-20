@@ -42,6 +42,8 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 ## SELECTED DESIGN- DESIGN 5
 
+![design 5](https://user-images.githubusercontent.com/46929012/53076068-c1e2e000-3514-11e9-816f-885000b06bbe.jpg)
+
 ![](![53038494-e900c980-34a2-11e9-9330-583d82d7b0b0](https://user-images.githubusercontent.com/46936484/53070525-737a1500-3505-11e9-9674-1d7b61bb6968.jpg))
 
 
