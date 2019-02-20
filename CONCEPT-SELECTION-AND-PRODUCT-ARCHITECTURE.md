@@ -101,7 +101,7 @@ Energy Interaction|||||
 
 -|Sub System 2|Sub System 3|Sub System 4|Sub system 5
 -|-|-|-|-
-Data Interaction|||||
+Data Interaction|movement gesture is received|gesture based movement requires  data transfer|-|it will receive the data and stop the movement of the object|
 Material Interaction|||||
 Energy Interaction|||||
 
