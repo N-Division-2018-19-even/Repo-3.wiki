@@ -106,9 +106,12 @@ Material Interaction|||||
 Energy Interaction|||||
 
 ## System interaction details table
-|User|System|
-|-|-|
+MOVEMENT
 
+|User|System|
+|The user gestures|The bot moves accordingly.|
+
+ 
 
 
 
