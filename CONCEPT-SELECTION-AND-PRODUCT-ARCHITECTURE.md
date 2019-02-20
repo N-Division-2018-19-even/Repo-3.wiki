@@ -72,11 +72,12 @@ Spatial interaction|The crane arm system will be kept above the movement system|
 
 **Sub System 2**
 
--|Sub System 1|Sub System 2|-|-|-|-|-
-Data Interaction|Gesture based movement requires data transfer.|Data is sent from gesture glove to the arm to take its task into action.|
-Material Interaction|-|-|
-Energy Interaction|-|-|
-Spatial interaction|-|-|
+|-|Sub System 1|Sub System 3|
+|-|-|-|
+|Data Interaction|Gesture based movement requires data transfer.|Data is sent from gesture glove to the arm to take its task into action.|
+|Material Interaction|-|-|
+|Energy Interaction|-|-|
+|Spatial interaction|-|-|
 
 
 
