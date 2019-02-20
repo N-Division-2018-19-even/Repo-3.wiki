@@ -60,7 +60,7 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 # System interaction details table
 
- ##Sub System 3(CRANE ARM AND CONTROL) 
+ ## Sub System 3(CRANE ARM AND CONTROL) 
 
 -|Sub System 1(Movement and sense)|Sub System 2(Gesture glove)|
 -|-|-|
@@ -98,20 +98,18 @@ Spatial interaction|The crane arm system will be kept above the movement system|
 ![function tree01](https://user-images.githubusercontent.com/46929012/53075908-5862d180-3514-11e9-923b-afd7de39bd27.png)
 
 ## System interaction details table
-### MOVEMENT
+### MOVEMENT AND SENSE
 |USER|SYSTEM|
 |-|-|
-|The user provides signals  through gestures | The bot identifies the signals|
-
-### RECEIVER
-|USER|SYSTEM|
-|-|-|
-|     |Receives the signal.|
+|The user provides signals  through gestures | The bot identifies the signals
+|The user provides gestures to the bot and move it near the object| Sense the object|
+| |Notify the user|
 
 ### GESTURE GLOVE
 |USER|SYSTEM|
 |-|-|
 |Provides gestures.|The signals are sent to the bot|
+| |The bot performs the functions accordingly|
 
 
 ### CRANE ARM AND CONTROL
@@ -121,14 +119,6 @@ Spatial interaction|The crane arm system will be kept above the movement system|
 |Commands through the glove   | Picks the object.|
 |Provides gestures for the bot to reach the desired place|Moves accordingly|
 |Commands through the glove|Place the object|
-
-
-### SENSOR
-|USER|SYSTEM|
-|-|-|
-| Provides gestures  |Identifies the gestures given by the user and moves accordingly.|
-
-
 
 
  
