@@ -84,11 +84,12 @@ Spatial interaction|The crane arm system will be kept above the movement system|
 
 **Sub System 1**
 
--|Sub System 2|Sub System 3-|-|-|-|-
-Data Interaction|movement gesture is received|gesture based movement requires  data transfer|
-Material Interaction|-|-|
-Energy Interaction|-|-|
-Spatial interaction|The moment system will be below the crane arm mechanism|-|
+|-|Sub System 2|Sub System 3|
+|-|-|-|
+|Data Interaction|movement gesture is received|gesture based movement requires  data transfer|
+|Material Interaction|-|-|
+|Energy Interaction|-|-|
+|Spatial interaction|The moment system will be below the crane arm mechanism|-|
 
 ## FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
