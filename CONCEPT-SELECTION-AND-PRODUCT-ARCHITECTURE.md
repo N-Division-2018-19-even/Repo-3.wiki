@@ -40,6 +40,11 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 5|Alternate device control|0|controlling both is almost the same
 
 
+## SELECTED DESIGN- DESIGN 5
+
+
+
+
 ## Sub System list
 
 |S.I |  Sub System name|
