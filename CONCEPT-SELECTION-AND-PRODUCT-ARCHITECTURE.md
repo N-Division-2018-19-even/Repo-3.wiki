@@ -62,28 +62,28 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 -|Sub System 1|Sub System 2|Sub System 3|Sub system 4
 -|-|-|-|-
-Data Interaction|||||
-Material Interaction|||||
-Energy Interaction|||||
+Data Interaction|It will send data and stop the movement of bot when object is sensed.|-|-|-|
+Material Interaction|-|-|-|-|
+Energy Interaction|-|-|-|-|
 
 
-**Sub System **
+**Sub System 4 **
 
 -|Sub System 1|Sub System 2|Sub System 3|Sub system 5
 -|-|-|-|-
-Data Interaction|||||
-Material Interaction|||||
-Energy Interaction|||||
-
+Data Interaction|-|Data is received and sent to crane arm.|Commands to lift and drop are sent from gesture glove||
+Material Interaction|-|-|-|-|
+Energy Interaction|-|-|-|-|
+-
 
 
 **Sub System 3**
 
 -|Sub System 1|Sub System 2|Sub System 4|Sub system 5
 -|-|-|-|-
-Data Interaction|||||
-Material Interaction|||||
-Energy Interaction|||||
+Data Interaction|Gesture based movement requires data transfer.|Data is sent from gesture glove to the receiver.|data is sent from gesture glove to pick and drop objects|-|
+Material Interaction|-|-|-|-|
+Energy Interaction|-|-|-|-|
 
 
 
@@ -91,7 +91,7 @@ Energy Interaction|||||
 
 -|Sub System 1|Sub System 3|Sub System 4|Sub system 5
 -|-|-|-|-
-Data Interaction|||||
+Data Interaction|Movement is gesture based.|Data is sent from glove to reciever|Data for lifting and dropping objects is sent to crane arm through receiver.|-|
 Material Interaction|||||
 Energy Interaction|||||
 
