@@ -53,59 +53,41 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 |S.I |  Sub System name|
 |-|-|
-|1|Movement|
-|2|Receiver|
-|3|Gesture glove|
-|4|Crane arm and control |
-|5|Sensor|
+|1|Movement and sense|
+|2|Gesture glove|
+|3|Crane arm and Control| |
+
 
 # System interaction details table
-**Sub System 5**
 
--|Sub System 1|Sub System 2|Sub System 3|Sub system 4
--|-|-|-|-
-Data Interaction|It will send data and stop the movement of bot when object is sensed.|-|-|-|
-Material Interaction|-|-|-|-|
-Energy Interaction|-|-|-|-|
+**Sub System 3(CRANE ARM AND CONTROL) **
 
-
-**Sub System 4 **
-
--|Sub System 1|Sub System 2|Sub System 3|Sub system 5
--|-|-|-|-
-Data Interaction|-|Data is received and sent to crane arm.|Commands to lift and drop are sent from gesture glove||
-Material Interaction|-|-|-|-|
-Energy Interaction|-|-|-|-|
--
-
-
-**Sub System 3**
-
--|Sub System 1|Sub System 2|Sub System 4|Sub system 5
--|-|-|-|-
-Data Interaction|Gesture based movement requires data transfer.|Data is sent from gesture glove to the receiver.|data is sent from gesture glove to pick and drop objects|-|
-Material Interaction|-|-|-|-|
-Energy Interaction|-|-|-|-|
-
+-|Sub System 1|Sub System 2|
+-|-|-|
+Data Interaction|-|Data is received and sent to crane arm.||
+Material Interaction|-|-|
+Energy Interaction|-|-|
+Spatial interaction|The crane arm system will be kept above the movement system|-|
 
 
 **Sub System 2**
 
--|Sub System 1|Sub System 3|Sub System 4|Sub system 5
--|-|-|-|-
-Data Interaction|Movement is gesture based.|Data is sent from glove to reciever|Data for lifting and dropping objects is sent to crane arm through receiver.|-|
-Material Interaction|||||
-Energy Interaction|||||
+-|Sub System 1|Sub System 2|-|-|-|-|-
+Data Interaction|Gesture based movement requires data transfer.|Data is sent from gesture glove to the arm to take its task into action.|
+Material Interaction|-|-|
+Energy Interaction|-|-|
+Spatial interaction|-|-|
+
 
 
 
 **Sub System 1**
 
--|Sub System 2|Sub System 3|Sub System 4|Sub system 5
--|-|-|-|-
-Data Interaction|movement gesture is received|gesture based movement requires  data transfer|-|it will receive the data and stop the movement of the object|
-Material Interaction|||||
-Energy Interaction|||||
+-|Sub System 2|Sub System 3-|-|-|-|-
+Data Interaction|movement gesture is received|gesture based movement requires  data transfer|
+Material Interaction|-|-|
+Energy Interaction|-|-|
+Spatial interaction|The moment system will be below the crane arm mechanism|-|
 
 ## FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
@@ -127,20 +109,22 @@ Energy Interaction|||||
 ### GESTURE GLOVE
 |USER|SYSTEM|
 |-|-|
-|Provides gestures.|The signals are identified and moves accordingly.|
+|Provides gestures.|The signals are sent to the bot|
 
 
 ### CRANE ARM AND CONTROL
 
 |USER|SYSTEM|
 |-|-|
-|    | Picks and places the object .|
+|Commands through the glove   | Picks the object.|
+|Provides gestures for the bot to reach the desired place|Moves accordingly|
+|Commands through the glove|Place the object|
 
 
 ### SENSOR
 |USER|SYSTEM|
 |-|-|
-|      |Identifies the gestures given by the user and moves accordingly.|
+| Provides gestures  |Identifies the gestures given by the user and moves accordingly.|
 
 
 
