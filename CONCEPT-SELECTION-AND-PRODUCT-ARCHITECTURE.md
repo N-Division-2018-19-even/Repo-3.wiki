@@ -106,10 +106,36 @@ Material Interaction|||||
 Energy Interaction|||||
 
 ## System interaction details table
-MOVEMENT
+### MOVEMENT
+|USER|SYSTEM|
+|-|-|
+|The user provides signals  through gestures | The bot identifies the signals|
 
-|User|System|
-|The user gestures|The bot moves accordingly.|
+### RECEIVER
+|USER|SYSTEM|
+|-|-|
+|     |Receives the signal.|
+
+### GESTURE GLOVE
+|USER|SYSTEM|
+|-|-|
+|Provides gestures.|The signals are identified and moves accordingly.|
+
+
+### CRANE ARM AND CONTROL
+
+|USER|SYSTEM|
+|-|-|
+|    | Picks and places the object .|
+
+
+### SENSOR
+|USER|SYSTEM|
+|-|-|
+|      |Identifies the gestures given by the user and moves accordingly.|
+
+
+
 
  
 
