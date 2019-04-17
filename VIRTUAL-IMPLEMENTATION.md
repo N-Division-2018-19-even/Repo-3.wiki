@@ -35,7 +35,7 @@
 
 
 ## FLOW CHART
-
+![](https://user-images.githubusercontent.com/46929012/56304179-2e680d00-615b-11e9-8951-02b71cd9cd14.jpg)
 
 ## CIRCUIT DIAGRAM
 
