@@ -29,3 +29,31 @@
 |13.|Jumper wires|-|-|25|-|
 |14.|Screws|-|-|16|-|	
 
+#  SUBSYSTEM 2
+
+# 3D MODEL
+
+
+## FLOW CHART
+
+
+## CIRCUIT DIAGRAM
+
+
+
+## BOM
+
+#  SUBSYSTEM 3
+
+
+## 3D MODEL
+
+
+## FLOW CHART
+
+
+## CIRCUIT DIAGRAM
+
+
+## BOM
+
