@@ -38,6 +38,7 @@
 ![](https://user-images.githubusercontent.com/46929012/56304179-2e680d00-615b-11e9-8951-02b71cd9cd14.jpg)
 
 ## CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/46929012/56304667-43916b80-615c-11e9-9481-b3015101baba.jpg)
 
 
 
