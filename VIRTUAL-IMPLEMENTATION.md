@@ -55,7 +55,7 @@
 ![](https://user-images.githubusercontent.com/46929012/56374049-f4147380-621f-11e9-909b-7e173ef821b6.png)
 
 ## CIRCUIT DIAGRAM
-
+![](https://user-images.githubusercontent.com/46929012/56374217-4190e080-6220-11e9-982c-a17d869cfbf4.png)
 
 ## BOM
 
