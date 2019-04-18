@@ -58,4 +58,14 @@
 ![](https://user-images.githubusercontent.com/46929012/56374217-4190e080-6220-11e9-982c-a17d869cfbf4.png)
 
 ## BOM
+|s.no|Part name|Material|Description|Quantity|Process|
+|-|-|-|-|-|-|
+|1|Linkages|metal|15 cm long link with one hole at the end|2|cutting|
+|2|DC motor|10rpm,12 v|1|-|	
+|3|pulley|plastic|-|2|-|	
+|4|rope|-|40cm|1|-|	
+|5|box|metal sheet|3 sided, to contain actuator and support crane arm|1|cutting and bending|
+|6|hook|metal sheet|-|1|cutting, bending|
+|7|jumper wires|-|male to male and male to female|15|-|			
+|8|nuts and bolts|-|-|9|-|	
 
