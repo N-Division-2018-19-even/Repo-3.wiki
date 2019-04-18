@@ -31,7 +31,7 @@
 
 #  SUBSYSTEM 2
 
-# 3D MODEL
+## 3D MODEL
 
 
 ## FLOW CHART
@@ -43,6 +43,7 @@
 
 
 ## BOM
+![](https://user-images.githubusercontent.com/46929012/56373787-5b7df380-621f-11e9-9ac7-f62dbc01a1e8.png)
 
 #  SUBSYSTEM 3
 
