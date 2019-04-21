@@ -1,4 +1,4 @@
-# SUBSYSTEM 1
+# SUBSYSTEM 1(MOVEMENT)
 
 ## 3D MODEL
 ![](https://user-images.githubusercontent.com/46929012/56468584-11c62080-644c-11e9-809a-72e5537e80ec.png)
@@ -30,7 +30,7 @@
 |14.|Screws|-|-|16|-|	
 
 
-#  SUBSYSTEM 2
+#  SUBSYSTEM 2(CRANE ARM)
 
 
 ## 3D MODEL
