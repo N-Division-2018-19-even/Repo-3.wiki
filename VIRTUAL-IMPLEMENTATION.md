@@ -1,7 +1,7 @@
 # SUBSYSTEM 1
 
 ## 3D MODEL
-
+![](https://user-images.githubusercontent.com/46929012/56468584-11c62080-644c-11e9-809a-72e5537e80ec.png)
 
 ## FLOW CHART
 ![](https://user-images.githubusercontent.com/46929012/56468480-ae87be80-644a-11e9-93e7-7c117087f059.png)
