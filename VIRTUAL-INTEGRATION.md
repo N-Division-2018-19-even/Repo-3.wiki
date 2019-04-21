@@ -31,4 +31,12 @@
 |12.|Nuts|-|-|16|-|	
 |13.|Jumper wires|-|-|25|-|
 |14.|Screws|-|-|16|-|	
+|15|Linkages|metal|15 cm long link with one hole at the end|2|cutting|
+|16|DC motor|10rpm,12 v|1|-|	
+|17|pulley|plastic|-|2|-|	
+|18|rope|-|40cm|1|-|	
+|19|box|metal sheet|3 sided, to contain actuator and support crane arm|1|cutting and bending|
+|20|hook|metal sheet|-|1|cutting, bending|
+|21|jumper wires|-|male to male and male to female|15|-|			
+|22|nuts and bolts|-|-|9|-|	
 
