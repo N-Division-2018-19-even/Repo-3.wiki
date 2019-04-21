@@ -9,7 +9,7 @@
 
 
 ## CIRCUIT DIAGRAM
-
+![](https://user-images.githubusercontent.com/46929012/56468032-4930cf00-6444-11e9-8789-5ace4450ebf4.png)
 
 
 
