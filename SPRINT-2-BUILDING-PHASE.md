@@ -6,6 +6,6 @@ Acrylic sheet of required dimensions was cut using laser cutting machine. These 
 This subsystem shares spatial interaction with subsystem 1, and data interaction with subsystem 1.
 
 ## IMAGE OF SUBSYSTEM 2:
-![](![IMG_20190426_073356](https://user-images.githubusercontent.com/46936484/56778843-04b38380-67f6-11e9-880f-72d9ba54d86e.jpg))
+![](https://user-images.githubusercontent.com/46936484/56778843-04b38380-67f6-11e9-880f-72d9ba54d86e.jpg)
 
 
