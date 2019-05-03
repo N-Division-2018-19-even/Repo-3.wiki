@@ -1,6 +1,12 @@
 ## SUB-SYSTEM NAME:
 
 Movement 
+
+
+## FABRICATION PLAN
+The steel rod needed some cutting work to make the slider mechanism . The DC motors are connected in series so they required soldering.
+
+
 ## INTERACTION ASPECT DETAILS:
 
 
