@@ -42,9 +42,7 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
 ## SELECTED DESIGN- DESIGN 5
 
-![design 5](https://user-images.githubusercontent.com/46929012/53076068-c1e2e000-3514-11e9-816f-885000b06bbe.jpg)
-
-![](![53038494-e900c980-34a2-11e9-9330-583d82d7b0b0](https://user-images.githubusercontent.com/46936484/53070525-737a1500-3505-11e9-9674-1d7b61bb6968.jpg))
+![IMG-20190503-WA0033gh](https://user-images.githubusercontent.com/46936484/57351900-2fe88c00-7181-11e9-89bc-dac07bf8313c.jpg)
 
 
 
@@ -54,7 +52,7 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 |S.I |  Sub System name|
 |-|-|
 |1|Movement and sense|
-|2|Gesture glove|
+|2|Gesture controller|
 |3|Crane arm and Control| |
 
 
@@ -62,7 +60,7 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 
  ## Sub System 3(CRANE ARM AND CONTROL) 
 
--|Sub System 1(Movement and sense)|Sub System 2(Gesture glove)|
+-|Sub System 1(Movement and sense)|Sub System 2(Gesture controller)|
 -|-|-|
 Data Interaction|-|Data is received and sent to crane arm.||
 Material Interaction|-|-|
@@ -70,7 +68,7 @@ Energy Interaction|-|-|
 Spatial interaction|The crane arm system will be kept above the movement system|-|
 
 
-## Sub System 2(GESTURE GLOVE)
+## Sub System 2(GESTURE CONTROLLER)
 
 |-|Sub System 1(Movement and sense)|Sub System 3(Crane arm and control)|
 |-|-|-|
@@ -84,7 +82,7 @@ Spatial interaction|The crane arm system will be kept above the movement system|
 
 ## Sub System 1(MOVEMENT AND SENSE)
 
-|-|Sub System 2(Gesture glove)|Sub System 3(Crane arm and control)|
+|-|Sub System 2(Gesture controller)|Sub System 3(Crane arm and control)|
 |-|-|-|
 |Data Interaction|movement gesture is received|gesture based movement requires  data transfer|
 |Material Interaction|-|-|
