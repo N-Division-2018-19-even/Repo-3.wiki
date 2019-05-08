@@ -38,5 +38,6 @@
 |19|box|metal sheet|3 sided, to contain actuator and support crane arm|1|cutting and bending|
 |20|hook|metal sheet|-|1|cutting, bending|
 |21|jumper wires|-|male to male and male to female|15|-|			
-|22|nuts and bolts|-|-|9|-|	
+|22|nuts and bolts|-|-|9|-|
+|22|Bluetooth module for arduino|-|-|1|-|	
 
