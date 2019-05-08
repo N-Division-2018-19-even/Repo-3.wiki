@@ -10,12 +10,12 @@
 |Objectives|Weightage| Design idea 1| Design idea 2| Design idea 3 |Design idea 4 | Design idea 5|
 |-|-|-|-|-|-|-|
 |Maximum range | 6 | 0 |DATUM | 0  | 0  | 0|
-|Easy to use| 7 | - | DATUM  |  - |  - |  +|
-|Gesture control| 8|  -| DATUM | 0  |  0 | 0| 
-|Alternate device control| 4| -  |  DATUM | - |  0 |0|
+|Easy to use| 7 | + | DATUM  |  - |  - |  +|
+|Gesture control| 8|  +| DATUM | 0  |  0 | 0| 
+|Alternate device control| 4| + |  DATUM | - |  0 |0|
 |Positive score||0|0|0|0|7|
-|Negative score||-15|0|-11|-7|0|
-|Total score||-15|0|-11|-7|7|
+|Negative score||+19|0|-11|-7|0|
+|Total score||+19|0|-11|-7|7|
 
 
 ## JUSTIFICATION OF PUGH CHART-
@@ -23,9 +23,9 @@
 DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
 1|MAXIMUM RANGE|0|Both the designs will have the same range.
-1|EASY USAGE|-7|The design 1 is based on pulley, whose thread can sometimes get entangled.
-1|GESTURE CONTROL|-8|Both of them are gesture controlled,but controlling a pulley system would be more complicated.
-1|Alternate device control|-4|Controlling a pulley drive will require more control than linkage
+1|EASY USAGE|+7|The design 1 is based on pulley, which is more compared ti linkage mechanism ,which will be complicated.
+1|GESTURE CONTROL|+8|Both of them are gesture controlled,but controlling a pulley system would be more easy as linkage  mechanism has to be controlled wrt initial conditions also.
+1|Alternate device control|+4|Controlling a linkage drive drive will require more control than pulley.
 3|MAXIMUM RANGE|0|Both the designs will have the same range.
 3|EASY USAGE|-7|The design 3 is based on scissor mechanism,the crane arm is less voluntary.
 3|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a scissor mechanized crane arm would be more complicated, as it is comparatively less voluntary.
